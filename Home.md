@@ -1,1 +1,2 @@
-Welcome to the satellite-image-time-series wiki!
+* [Português](https://github.com/lapig-ufg/satellite-image-time-series/wiki/Documenta%C3%A7%C3%A3o-em-Portugu%C3%AAs)
+* [English](https://github.com/lapig-ufg/satellite-image-time-series/wiki/English-version-of-documentation)
